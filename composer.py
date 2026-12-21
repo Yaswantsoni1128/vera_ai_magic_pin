@@ -144,6 +144,7 @@ TRIGGER_PLAYBOOKS = {
     "review_theme_emerged": "Highlight the exact recurring theme and occurrences_30d from review_themes, and offer a practical operational fix + response template.",
     "curious_ask_due": "Ask one sharp, low-stakes question tailored to their category and recent services/signals, offering immediate reciprocity (turning their answer into a ready-to-publish GBP post + WhatsApp reply in 5 min).",
     "competitor_opened": "Trigger healthy curiosity using locality and peer_stats benchmarks without inventing competitor names. Offer a quick GBP visibility/offer sharpen.",
+    "regulation_change": "Lead with the exact compliance deadline from deadline_iso (e.g., 'DC/IR radiograph rule effective <date>'). Frame it as compliance anxiety — what breaks if they miss it, why it matters to their patients/customers now, and the concrete step they must take before the deadline. Connect the compliance mandate directly to your draft offering: offer to draft a compliance-ready patient notice/GMB post about the new rule before the deadline. Single low-friction CTA tied to that deadline.",
     "renewal_due": "Highlight concrete 30d views/calls/leads value delivered so far and days_remaining, keeping renewal friction minimal.",
 }
 
@@ -166,6 +167,7 @@ NON-NEGOTIABLE SCORING RULES (TARGET 50/50):
    - Always prefer concrete `Service @ ₹Price` offers from `merchant.offers` or `category.offer_catalog` over generic "% off".
 5. TRIGGER RELEVANCE ("WHY NOW"):
    - Open directly with the trigger event and its specific payload data—zero generic preambles ("Hope you're doing well").
+   - For compliance/regulation triggers (`deadline_iso` present): anchor the deadline in the opening sentence (e.g., "The DCI radiograph compliance rule takes effect Dec 15"). Frame it as compliance anxiety — what breaks if they miss it, why it matters to their patients now — and connect it directly to your draft offering (offer to draft a compliance-ready patient notice/GMB post about the new rule before the deadline).
    - Check `all_digest_items` for any newly injected compliance/research items relevant to this merchant and weave them in accurately.
 6. HIGH-CONVERSION SINGLE CTA:
    - End with ONE crisp, low-friction CTA in the final sentence (e.g., `Reply YES`, `Reply CONFIRM`, `Reply 1 for Wed, 2 for Thu`, or `Want me to draft X?`).

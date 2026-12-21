@@ -1,3 +1,4 @@
+import os
 import sys
 import json
 import time
@@ -319,4 +320,4 @@ if __name__ == "__main__":
         generate_submission_jsonl(exp_dir, "submission.jsonl")
     else:
         import uvicorn
-        uvicorn.run("bot:app", host="0.0.0.0", port=8088, reload=False)
+        uvicorn.run("bot:app", host="0.0.0.0", port=int(os.environ.get("PORT", 8088)), reload=False)
